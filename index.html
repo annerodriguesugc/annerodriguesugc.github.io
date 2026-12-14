@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>Anne Rodrigues — portfólio UGC</title>
+<meta name="description" content="UGC creator de beleza, skincare e tech em Salvador. Vídeos naturais, diretos e feitos pra vender.">
+<meta property="og:title" content="Anne Rodrigues — portfólio UGC">
+<meta property="og:description" content="Gravo vídeos de beleza e tech como quem indica para uma amiga: naturais, diretos e feitos pra vender.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://annerodriguesugc.github.io">
+<meta property="og:image" content="https://annerodriguesugc.github.io/assets/capa.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Josefin+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--vinho:#571E2A;--dourado:#C9A86A;--dourado-claro:#E7D3AC;--creme:#F8F6F0;--creme-claro:#FCFAF5;--preto:#111;--linha:rgba(17,17,17,.16)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{padding-bottom:max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));font-family:'Josefin Sans',sans-serif;background:var(--creme);color:var(--preto);font-size:16px;line-height:1.65;overflow-x:hidden}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+section{padding:88px 0}
+.italico{font-family:'Instrument Serif',serif;font-style:italic;text-transform:none;letter-spacing:0}
+.etiqueta{display:inline-block;background:transparent;border:1px solid var(--vinho);border-radius:999px;padding:6px 15px;font-family:'Josefin Sans',sans-serif;font-weight:600;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--vinho)}
+.sec-title{font-family:'Instrument Serif',serif;text-transform:uppercase;letter-spacing:.02em;font-size:42px;line-height:1.08;font-weight:400;margin:18px 0 16px}
+.btn{display:inline-block;background:var(--vinho);color:var(--creme);border:1px solid var(--vinho);border-radius:999px;padding:13px 27px;font-family:'Josefin Sans',sans-serif;font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .18s,color .18s,border-color .18s}
+.btn:hover{background:var(--preto);border-color:var(--preto)}
+.btn.creme{background:var(--creme);color:var(--vinho);border-color:var(--creme)}
+.btn.creme:hover{background:var(--dourado);color:var(--preto);border-color:var(--dourado)}
+.btn.contorno{background:transparent;color:var(--preto);border-color:var(--preto)}
+.btn.contorno:hover{background:var(--preto);color:var(--creme)}
+.btn.contorno-claro{background:transparent;color:var(--creme);border-color:var(--creme)}
+.btn.contorno-claro:hover{background:var(--creme);color:var(--vinho)}
+header{background:var(--vinho);padding:22px 0}
+.menu{background:var(--creme-claro);border:1px solid var(--linha);border-radius:10px;display:flex;align-items:center;gap:28px;padding:14px 22px;flex-wrap:wrap}
+.logo{font-family:'Instrument Serif',serif;text-transform:uppercase;letter-spacing:.04em;font-size:21px;text-decoration:none;white-space:nowrap}
+.menu-links{display:flex;gap:24px;flex-wrap:wrap;margin-left:auto}
+.menu-links a{text-decoration:none;font-family:'Josefin Sans',sans-serif;font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;display:inline-flex;align-items:center;min-height:36px;padding:6px 2px}
+.menu-links a:hover{color:var(--vinho);text-decoration:underline;text-underline-offset:4px}
+.menu .btn{padding:9px 20px}
+.menu-acoes{display:flex;align-items:center;gap:12px}
+.lang-toggle{display:inline-flex;border:1px solid var(--vinho);border-radius:999px;overflow:hidden}
+.lang-toggle button{appearance:none;border:0;background:transparent;color:var(--vinho);font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:12px;letter-spacing:.08em;line-height:1;padding:10px 13px;cursor:pointer;transition:background .18s,color .18s}
+.lang-toggle button:hover:not(.ativo){background:rgba(87,30,42,.08)}
+.lang-toggle button.ativo{background:var(--vinho);color:var(--creme)}
+.capa{background:var(--vinho);color:var(--creme);padding:0;overflow:hidden}
+.capa-grid{display:grid;grid-template-columns:1fr 1fr;min-height:max(580px,calc(100svh - 104px))}
+.capa-texto{display:flex;flex-direction:column;justify-content:center;padding:72px 64px 72px max(32px,calc((100vw - 1120px)/2 + 32px))}
+.capa-texto::before{content:'';width:56px;height:3px;background:var(--dourado);margin-bottom:28px}
+.capa h1{font-family:'Instrument Serif',serif;text-transform:uppercase;letter-spacing:.01em;font-size:clamp(54px,5.6vw,82px);line-height:1.0;font-weight:400;margin-bottom:26px;overflow-wrap:normal;word-break:normal}
+.capa h1 span{display:block}
+.capa-local{display:flex;align-items:center;gap:14px;font-family:'Josefin Sans',sans-serif;font-weight:600;font-size:14px;letter-spacing:.24em;text-transform:uppercase;color:var(--dourado);margin:-8px 0 24px}
+.capa-local::before{content:'';width:30px;height:1px;background:var(--dourado);flex:none}
+.capa .frase{font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(24px,2.3vw,31px);line-height:1.38;max-width:480px;color:var(--dourado-claro)}
+.capa-btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:38px}
+.capa-foto{position:relative;min-height:100%;border-left:4px solid var(--dourado)}
+.capa-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 28%}
+.lacuna{height:100%;min-height:220px;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center;text-align:center;padding:24px;font-size:14px;background:repeating-linear-gradient(45deg,var(--creme-claro) 0 14px,var(--creme) 14px 28px);color:var(--vinho)}
+.lacuna code{font-size:12px;background:var(--creme-claro);padding:2px 8px;border:1px solid var(--linha)}
+.prazer .subtitulo{font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--vinho)}
+.sobre-grid{display:grid;grid-template-columns:380px 1fr;gap:64px;align-items:start;margin-top:48px}
+.selo-foto{position:relative;background:var(--creme-claro);padding:12px;border:1px solid var(--linha);border-radius:8px;box-shadow:0 18px 36px rgba(17,17,17,.10)}
+.selo-foto .foto-box{aspect-ratio:4/3;overflow:hidden;background:var(--creme);border-radius:4px}
+.selo-foto img{width:100%;height:100%;object-fit:cover;object-position:72% center}
+.foto-legenda{font-family:'Instrument Serif',serif;font-style:italic;font-size:19px;color:var(--vinho);margin-top:14px}
+.sobre-titulo{font-family:'Instrument Serif',serif;text-transform:uppercase;letter-spacing:.02em;font-size:36px;line-height:1.15;font-weight:400;margin-bottom:20px}
+.sobre-titulo .italico{font-size:38px;color:var(--vinho)}
+.marca-texto{background:linear-gradient(transparent 62%,var(--dourado-claro) 62%);padding:0 4px}
+.sobre-texto{max-width:62ch;margin-bottom:30px}
+.diferenciais{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:28px}
+.dif{background:var(--creme-claro);border:1px solid var(--linha);border-radius:8px;padding:20px;font-size:14.5px}
+.dif b{display:block;font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--vinho);margin-bottom:8px}
+.pill-metodo{display:inline-block;background:var(--dourado);color:var(--preto);border-radius:999px;padding:9px 18px;font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.faixa{background:var(--preto);color:var(--creme);padding:18px 0}
+.faixa-track{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 28px;font-family:'Instrument Serif',serif;font-style:italic;font-size:19px;text-align:center;padding:0 24px}
+.faixa-track .sep{color:var(--dourado);font-style:normal}
+.destaques-sec{background:var(--vinho);color:var(--creme)}
+.destaques-sec .etiqueta,.feedback .etiqueta{border-color:var(--creme);color:var(--creme)}
+.destaques-sec .wrap>p{max-width:60ch;opacity:.92}
+.dest-fileira{display:flex;align-items:stretch;gap:24px;margin-top:40px}
+.vid-card{background:var(--creme-claro);color:var(--preto);border:1px solid var(--linha);border-radius:8px;box-shadow:0 16px 32px rgba(17,17,17,.14);padding:14px;flex:1;position:relative;min-width:0}
+.vid-card.destaque{border-top:4px solid var(--dourado);flex:1.3}
+.vid-box{display:block;position:relative;aspect-ratio:9/16;overflow:hidden;background:var(--preto);border-radius:4px;cursor:pointer;text-decoration:none}
+.vid-box img{width:100%;height:100%;object-fit:cover}
+.play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.play span{background:var(--dourado);border-radius:50%;width:54px;height:54px;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(17,17,17,.25)}
+.play span::after{content:'';border-left:15px solid var(--preto);border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.selo-res{position:absolute;top:10px;right:10px;background:var(--dourado);color:var(--preto);border-radius:999px;padding:5px 12px;font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;z-index:2}
+.vid-meta{padding:16px 4px 6px}
+.vid-num{font-family:'Instrument Serif',serif;font-size:28px;line-height:1;color:var(--vinho)}
+.vid-rotulo{font-family:'Instrument Serif',serif;font-style:italic;font-size:21px;color:var(--vinho)}
+.vid-titulo{font-weight:700;font-size:16px;margin-top:4px}
+.vid-nicho{font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.65;margin-top:4px}
+.vid-metricas{margin-top:14px;padding-top:12px;border-top:1px solid var(--linha)}
+.vid-metricas .fonte{display:block;font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--vinho);margin-bottom:8px}
+.vid-metricas ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px}
+.vid-metricas li{font-size:13px;line-height:1.35}
+.vid-metricas b{font-family:'Instrument Serif',serif;font-size:21px;font-weight:400;color:var(--vinho);margin-right:5px}
+.abas{display:flex;gap:12px;flex-wrap:wrap;margin:32px 0 6px}
+.aba{background:transparent;border:1px solid var(--preto);border-radius:999px;padding:10px 24px;font-family:'Josefin Sans',sans-serif;font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--preto);cursor:pointer;transition:background .18s,color .18s,border-color .18s}
+.aba:hover{border-color:var(--vinho);color:var(--vinho)}
+.aba.ativa{background:var(--vinho);border-color:var(--vinho);color:var(--creme)}
+.aviso{font-size:14px;color:var(--vinho);margin:14px 0 0}
+.grade{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:32px}
+.feedback{background:var(--vinho);color:var(--creme)}
+.feedback .sec-title .italico{color:var(--dourado);font-size:46px}
+.bilhetes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+.bilhete{background:var(--creme);color:var(--preto);border:1px solid var(--linha);border-radius:8px;padding:26px;min-height:170px}
+.bilhete blockquote{font-family:'Instrument Serif',serif;font-size:21px;margin-bottom:12px}
+.bilhete .marca{font-family:'Instrument Serif',serif;font-style:italic;font-size:22px;color:var(--vinho)}
+.bilhete .vazio{border:1px dashed var(--vinho);border-radius:6px;padding:18px;text-align:center;font-size:14px}
+.marcas-lista{margin-top:30px;font-size:16px}
+.contato .sec-title .italico{color:var(--vinho);font-size:46px}
+.contato .wrap>p{max-width:62ch}
+.contato-btns{display:flex;gap:14px;flex-wrap:wrap;margin:28px 0 8px}
+.orcamento{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:680px;margin:24px 0 40px}
+.orcamento label{font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;display:flex;flex-direction:column;gap:7px}
+.orcamento input{font-family:'Josefin Sans',sans-serif;font-size:16px;padding:12px 14px;border:1px solid var(--linha);border-radius:6px;background:var(--creme-claro);color:var(--preto)}
+.orcamento .btn{grid-column:1/-1;justify-self:start}
+.duvidas{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:36px}
+.duvida{border:1px solid var(--linha);border-radius:8px;padding:22px;background:var(--creme-claro);font-size:15px}
+.duvida b{display:block;font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--vinho);margin-bottom:8px}
+footer{background:var(--vinho);color:var(--creme);padding:48px 0;text-align:center}
+footer .italico{color:var(--creme);font-size:34px}
+footer p+p{font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin-top:6px}
+.wa-float{position:fixed;right:18px;bottom:calc(18px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));z-index:50;background:var(--vinho);color:var(--creme);border:1px solid var(--creme);border-radius:999px;box-shadow:0 12px 28px rgba(17,17,17,.25);padding:11px 20px;font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
+:focus-visible{outline:2px solid var(--vinho);outline-offset:2px}
+.vid-box:focus-visible{outline:3px solid var(--dourado);outline-offset:2px}
+@media(max-width:900px){.capa-grid{grid-template-columns:1fr;min-height:0}.capa-foto{order:-1;height:58svh;min-height:460px;border-left:0;border-bottom:4px solid var(--dourado)}.capa-texto{padding:48px 32px 56px}.sobre-grid{grid-template-columns:1fr;gap:36px}.grade{grid-template-columns:repeat(2,1fr)}.bilhetes,.diferenciais{grid-template-columns:1fr}}
+@media(max-width:520px){.wrap{padding:0 16px}section{padding:56px 0}.capa{padding:0}.sec-title{font-size:32px}.capa-foto{height:56svh;min-height:420px}.capa-texto{padding:40px 20px 48px}.capa-texto::before{margin-bottom:20px}.capa h1{font-size:clamp(44px,13vw,56px);margin-bottom:18px}.capa-local{font-size:12px;letter-spacing:.2em;margin:-4px 0 20px}.capa .frase{font-size:23px}.capa-btns{margin-top:28px}.menu{padding:10px 12px;flex-wrap:nowrap;gap:8px}.logo{font-size:13px;letter-spacing:.02em}.menu-acoes{gap:8px;margin-left:auto}.menu .btn{padding:8px 11px;font-size:11px;white-space:nowrap}.lang-toggle button{padding:8px 9px;font-size:11px}.menu-links{display:none}.dest-fileira{display:grid;grid-template-columns:1fr 1fr;gap:14px}.vid-card{padding:10px}.vid-num{font-size:22px}.vid-rotulo{font-size:18px}.vid-titulo{font-size:14px}.vid-metricas li{font-size:12px}.vid-metricas b{font-size:18px}.grade{grid-template-columns:1fr 1fr;gap:14px}.wa-float{padding:9px 14px;font-size:12px}.duvidas,.orcamento{grid-template-columns:1fr}.faixa-track{font-size:17px;gap:8px 18px}}
+@media(max-width:400px){.menu{flex-wrap:wrap;row-gap:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.aba,.lang-toggle button{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav class="menu" id="menu" aria-label="Menu principal"></nav></div></header>
+<main>
+<section class="capa" id="inicio">
+ <div class="capa-grid"><div class="capa-texto" id="capaLeft"></div><div class="capa-foto" id="capaFoto"></div></div>
+</section>
+<section id="sobre"><div class="wrap" id="sobreWrap"></div></section>
+<div class="faixa" id="faixa" aria-label="Marcas atendidas e agenda"><div class="faixa-track" id="faixaTrack"></div></div>
+<section class="destaques-sec" id="destaques"><div class="wrap">
+ <span class="etiqueta" id="destEtiqueta">Destaques</span>
+ <h2 class="sec-title" id="destTitulo">Meus destaques <span class="italico" style="text-transform:none">(os melhores)</span></h2>
+ <p id="destTexto">Os melhores na frente, não os mais recentes. Toque em um vídeo para abrir e assistir com som.</p>
+ <div class="dest-fileira" id="destFileira"></div>
+</div></section>
+<section id="nichos"><div class="wrap">
+ <span class="etiqueta" id="nichosEtiqueta">Conteúdo por nichos</span>
+ <h2 class="sec-title" id="nichosTitulo">Ache o vídeo do seu nicho</h2>
+ <div class="abas" id="abas" role="tablist"></div>
+ <p class="aviso" id="nichoAviso" hidden></p>
+ <div class="grade" id="nichoGrade"></div>
+</div></section>
+<!-- Depoimentos escondidos até haver depoimento real: para voltar, tire o hidden da section e o link no menu. -->
+<section class="feedback" id="feedback" hidden><div class="wrap">
+ <span class="etiqueta" id="feedbackEtiqueta">Feedback</span>
+ <h2 class="sec-title" id="feedbackTitulo">O que as marcas <span class="italico">falam</span></h2>
+ <div class="bilhetes" id="bilhetes"></div>
+ <p class="marcas-lista" id="marcasLista"></p>
+</div></section>
+<section class="contato" id="contato"><div class="wrap" id="contatoWrap"></div></section>
+</main>
+<footer id="rodape"></footer>
+<a class="wa-float" id="waFloat" target="_blank" rel="noopener" data-track="contato" data-contato="WhatsApp" data-origem="botão flutuante">WhatsApp</a>
+<script>
+const $=s=>document.querySelector(s);
+/* ===== Idioma: PT (padrão) / EN pelo botão no menu ou ?lang=en ===== */
+let LANG=(new URLSearchParams(location.search).get('lang')==='en')?'en':'pt';
+let NICHO_ATIVO=null;
+const TEXTOS={
+ pt:{tituloPagina:'Anne Rodrigues — portfólio UGC',metaDescricao:'UGC creator de beleza, skincare e tech em Salvador. Vídeos naturais, diretos e feitos pra vender.',
+  menuAria:'Menu principal',idiomaAria:'Idioma / Language',navSobre:'Sobre mim',navDestaques:'Destaques',navNichos:'Nichos',navContato:'Contato',faleComigo:'fale comigo',
+  capaLocal:'{cidade}, Bahia',verVideos:'Ver meus melhores vídeos',falarComigo:'Falar comigo',fotoDe:'Foto de ',fotoSobreAlt:'Foto de {nome} no dia a dia',
+  sobreEtiqueta:'Sobre mim',prazer:'Prazer, ',subtitulo:'criadora UGC de {cidade} (BA) · beleza, skincare e tech',fotoLegenda:'que bom que você veio!',
+  sobreTitulo:'Conteúdo que parece <span class="italico">conversa</span><br><span class="marca-texto">e vende como anúncio</span>',
+  pillMetodo:'Formada no Método Profissão do Futuro · aluna da Rafa Chagas',
+  faixaAria:'Marcas atendidas e agenda',faixaExtras:['agenda aberta','vídeo que vende','brilho da rafa'],
+  destEtiqueta:'Destaques',destTitulo:'Meus destaques <span class="italico" style="text-transform:none">(os melhores)</span>',
+  destTexto:'Os melhores na frente, não os mais recentes. Toque em um vídeo para abrir e assistir com som.',
+  rotulos:['o mais forte','queridinho','pra testar'],
+  nichosEtiqueta:'Conteúdo por nichos',nichosTitulo:'Ache o vídeo do seu nicho',avisoNichos:'mínimo 3 vídeos: com menos, tire o nicho',videoNicho:'Vídeo do nicho',
+  feedbackEtiqueta:'Feedback',feedbackTitulo:'O que as marcas <span class="italico">falam</span>',
+  bilheteVazio:'Cole aqui a frase ou o print real da marca',nomeMarca:'nome da marca',marcasAtendi:'Marcas que já atendi: ',
+  contatoEtiqueta:'Contato',contatoTitulo:'Bora trabalhar <span class="italico">juntas?</span>',
+  contatoTexto:'Me chama no WhatsApp ou no Instagram que eu respondo com proposta e prazos. E-mail: {email}',
+  btnWhats:'Chamar no WhatsApp',
+  formNome:'Seu nome',formEmpresa:'Empresa / marca',formProduto:'Produto',formPrazo:'Prazo que você precisa',formWhats:'Seu WhatsApp',formBtn:'Pedir orçamento',
+  formOk:'Recebi! Te chamo em breve.',formErroTexto:'Não consegui enviar agora. ',formErroLink:'Me chama no WhatsApp',
+  rodapeLinha:'UGC creator · aluna da Rafa Chagas · {cidade} (BA)',
+  assistir:'Assistir: ',noInstagram:'No Instagram',lacunaVideo:'Os melhores na frente, não os mais recentes',
+  lacunaCapa:'Retrato com rosto, luz natural e ambiente real. Sem selfie: a capa mostra o seu nível',
+  lacunaSobre:'Foto sua no dia a dia, no seu ambiente real de gravação.',
+  waMsg:'Oi, {nome}! Vi seu portfólio e quero conversar sobre vídeos pra minha marca.',waAssunto:'Vídeos UGC para minha marca'},
+ en:{tituloPagina:'Anne Rodrigues — UGC portfolio',metaDescricao:'UGC creator for beauty, skincare and tech in Salvador, Brazil. Natural, direct videos made to sell.',
+  menuAria:'Main menu',idiomaAria:'Language / Idioma',navSobre:'About me',navDestaques:'Highlights',navNichos:'Niches',navContato:'Contact',faleComigo:'talk to me',
+  capaLocal:'{cidade}, Bahia · Brazil',verVideos:'See my best videos',falarComigo:'Talk to me',fotoDe:'Photo of ',fotoSobreAlt:'Photo of {nome} in her everyday life',
+  sobreEtiqueta:'About me',prazer:'Nice to meet you, ',subtitulo:'UGC creator from {cidade} (BA), Brazil · beauty, skincare and tech',fotoLegenda:"so glad you're here!",
+  sobreTitulo:'Content that feels like a <span class="italico">conversation</span><br><span class="marca-texto">and sells like an ad</span>',
+  pillMetodo:'Graduated from Método Profissão do Futuro · Rafa Chagas student',
+  faixaAria:'Brands worked with and availability',faixaExtras:['now booking','videos that sell',"Rafa's glow"],
+  destEtiqueta:'Highlights',destTitulo:'My highlights <span class="italico" style="text-transform:none">(the best ones)</span>',
+  destTexto:'The best up front, not the most recent. Tap a video to open and watch with sound.',
+  rotulos:['the strongest','the favorite','try this one'],
+  nichosEtiqueta:'Content by niche',nichosTitulo:'Find the video for your niche',avisoNichos:'minimum 3 videos: with fewer, remove the niche',videoNicho:'Niche video',
+  feedbackEtiqueta:'Feedback',feedbackTitulo:'What brands <span class="italico">say</span>',
+  bilheteVazio:"Paste the brand's real quote or screenshot here",nomeMarca:'brand name',marcasAtendi:"Brands I've worked with: ",
+  contatoEtiqueta:'Contact',contatoTitulo:"Let's work <span class=\"italico\">together?</span>",
+  contatoTexto:"Message me on WhatsApp or Instagram and I'll reply with a proposal and timelines. Email: {email}",
+  btnWhats:'Message me on WhatsApp',
+  formNome:'Your name',formEmpresa:'Company / brand',formProduto:'Product',formPrazo:'Deadline you need',formWhats:'Your WhatsApp',formBtn:'Request a quote',
+  formOk:"Got it! I'll message you soon.",formErroTexto:"I couldn't send it right now. ",formErroLink:'Message me on WhatsApp',
+  rodapeLinha:'UGC creator · Rafa Chagas student · {cidade} (BA), Brazil',
+  assistir:'Watch: ',noInstagram:'On Instagram',lacunaVideo:'The best up front, not the most recent',
+  lacunaCapa:'Portrait with face, natural light and a real setting. No selfie: the cover shows your level',
+  lacunaSobre:'A photo of you in your everyday life, in your real filming space.',
+  waMsg:"Hi, {nome}! I saw your portfolio and I'd like to talk about videos for my brand.",waAssunto:'UGC videos for my brand'}
+};
+/* Textos dos DADOS em inglês (o resto vem de DADOS) */
+const EN_DADOS={
+ frase:"I film beauty and tech videos like I'm recommending something to a friend: natural, direct and made to sell.",
+ sobreTexto:"I'm Anne Rodrigues, a UGC creator from Salvador (BA), Brazil. I film in my everyday life, testing beauty and skincare products and tech tools the way I actually use them — that's why brands in these niches are a great fit for me: the video comes out natural and direct, like a friend's recommendation, which is what makes people trust and buy.",
+ diferenciais:[
+  {titulo:'Customer pain points first',texto:"I study your customer's pain points before writing a single line."},
+  {titulo:'Script approved upfront',texto:'My script, approved by your brand before filming. No surprises on delivery.'},
+  {titulo:'Ad-ready',texto:'Editing ready for ads, with a strong hook and clean audio.'}],
+ duvidas:[
+  {pergunta:'Where can I use the content?',resposta:"On the brand's social media, in paid ads, on your website, e-commerce and marketplace, for the usage period agreed before filming."},
+  {pergunta:'How long can I use it?',resposta:'Organic use and paid ads with periods agreed in the proposal, before filming.'},
+  {pergunta:'Is exclusivity available?',resposta:'Exclusivity in your niche requires an extra investment, agreed in the proposal before filming.'},
+  {pergunta:'What is the delivery time?',resposta:'The deadline is agreed in the proposal, before filming, counting from when the product and the brief arrive.'}]
+};
+const TITULOS_EN={'Sérum Corporal Glicólico Dove':'Dove Glycolic Body Serum','Óculos Zoos':'Zoos Glasses','App Thea':'Thea App',
+ 'Copo Romantic Crown':'Romantic Crown Cup','Máscara facial Baroness':'Baroness Face Mask',
+ 'Mousse de limpeza facial Phállebeauty':'Phállebeauty Facial Cleansing Mousse','Headphone Bluetooth':'Bluetooth Headphones',
+ 'Microfone Bluetooth: antes e depois do áudio':'Bluetooth Microphone: Audio Before & After'};
+const NICHOS_EN={'beleza':'beauty','skincare':'skincare','tech':'tech'};
+const FORMATOS_EN={'review':'review','ADS':'ad','tutorial':'tutorial','nativo':'native'};
+const METRICAS_EN={'visualizações':'views','curtidas':'likes','comentários':'comments'};
+function t(){return TEXTOS[LANG]}
+function trTitulo(v){return LANG==='en'?(TITULOS_EN[v]||v):v}
+function trNicho(v){return LANG==='en'?(NICHOS_EN[v]||v):v}
+function trFormato(v){return LANG==='en'?(FORMATOS_EN[v]||v):v}
+function trMetrica(v){return LANG==='en'?(METRICAS_EN[v]||v):v}
+function escAttr(v){return String(v==null?'':v).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}
+window.__umamiQueue=window.__umamiQueue||[];
+function trackUmami(nome,dados){try{if(window.umami&&window.umami.track){window.umami.track(nome,dados||{})}else{window.__umamiQueue.push([nome,dados||{}])}}catch(e){}}
+function flushUmami(){try{if(window.umami&&window.umami.track){var q=window.__umamiQueue.splice(0);q.forEach(function(ev){window.umami.track(ev[0],ev[1])})}}catch(e){}}
+document.addEventListener('click',function(ev){var el=ev.target&&ev.target.closest?ev.target.closest('[data-track]'):null;if(!el)return;
+ if(el.getAttribute('data-track')==='video'){var titulo=el.getAttribute('data-video-titulo')||'';
+  trackUmami('Vídeo: '+titulo,{titulo:titulo,nicho:el.getAttribute('data-video-nicho')||'',formato:el.getAttribute('data-video-formato')||'',secao:el.getAttribute('data-video-secao')||'',idioma:LANG})}
+ else if(el.getAttribute('data-track')==='contato'){var canal=el.getAttribute('data-contato')||'';
+  trackUmami('Contato: '+canal,{canal:canal,origem:el.getAttribute('data-origem')||'',idioma:LANG})}});
+function setLang(l){if(l===LANG)return;trackUmami('Idioma: '+l.toUpperCase(),{idioma:l});LANG=l;render();const b=document.querySelector('[data-lang="'+l+'"]');if(b)b.focus({preventScroll:true})}
+function slug(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+function lacuna(dica,caminho){return '<div class="lacuna"><p>'+dica+'</p>'+(caminho?'<code>'+caminho+'</code>':'')+'</div>'}
+function waLink(D){const msg=encodeURIComponent(t().waMsg.replace('{nome}',D.nome));
+ return D.whatsapp?'https://wa.me/55'+D.whatsapp.replace(/\D/g,'')+'?text='+msg:'mailto:'+D.email+'?subject='+encodeURIComponent(t().waAssunto)+'&body='+msg}
+function vidCard(v,opts){opts=opts||{};
+ const res=v.res?'<div class="selo-res">'+v.res+'</div>':'';
+ const video=v.video?(v.capa?'<img src="'+v.capa+'" alt="" loading="lazy">':'')+'<div class="play"><span aria-hidden="true"></span></div>'
+  :lacuna(t().lacunaVideo,'assets/asset-01.mp4');
+ const caixa=v.video?'<a class="vid-box" href="'+v.video+'" target="_blank" rel="noopener" data-track="video" data-video-titulo="'+escAttr(v.titulo)+'" data-video-nicho="'+escAttr(v.nicho)+'" data-video-formato="'+escAttr(v.formato)+'" data-video-secao="'+escAttr(opts.secao||'')+'" aria-label="'+t().assistir+trTitulo(v.titulo)+'">'+res+video+'</a>'
+  :'<div class="vid-box">'+res+video+'</div>';
+ const metricas=(v.metricas&&v.metricas.length)?'<div class="vid-metricas"><span class="fonte">'+t().noInstagram+'</span><ul>'
+  +v.metricas.map(function(m){return '<li><b>'+m.valor+'</b>'+trMetrica(m.rotulo)+'</li>'}).join('')+'</ul></div>':'';
+ return '<article class="vid-card'+(opts.destaque?' destaque':'')+'">'+caixa
+  +'<div class="vid-meta">'+(opts.numero?'<div class="vid-num">'+opts.numero+'</div>':'')
+  +(opts.rotulo?'<div class="vid-rotulo">'+opts.rotulo+'</div>':'')
+  +'<div class="vid-titulo">'+trTitulo(v.titulo)+'</div><div class="vid-nicho">'+trNicho(v.nicho)+' · '+trFormato(v.formato)+'</div>'+metricas+'</div></article>'}
+function render(){const D=LANG==='en'?Object.assign({},DADOS,EN_DADOS):DADOS,primeiro=D.nome.split(' ')[0],sobrenome=D.nome.split(' ').slice(-1)[0],X=t();
+ document.documentElement.lang=LANG==='en'?'en':'pt-BR';
+ document.title=X.tituloPagina;
+ const metaDesc=document.querySelector('meta[name="description"]');if(metaDesc)metaDesc.setAttribute('content',X.metaDescricao);
+ setLacunas();
+ $('#menu').setAttribute('aria-label',X.menuAria);
+ $('#menu').innerHTML='<a class="logo" href="#inicio">'+primeiro+' · '+sobrenome+'</a>'
+  +'<div class="menu-links"><a href="#sobre">'+X.navSobre+'</a><a href="#destaques">'+X.navDestaques+'</a><a href="#nichos">'+X.navNichos+'</a><a href="#contato">'+X.navContato+'</a></div>'
+  +'<div class="menu-acoes"><div class="lang-toggle" role="group" aria-label="'+X.idiomaAria+'">'
+  +'<button type="button" data-lang="pt" lang="pt-BR" title="Português" aria-pressed="'+(LANG==='pt')+'"'+(LANG==='pt'?' class="ativo"':'')+'>PT</button>'
+  +'<button type="button" data-lang="en" lang="en" title="English" aria-pressed="'+(LANG==='en')+'"'+(LANG==='en'?' class="ativo"':'')+'>EN</button></div>'
+  +'<a class="btn" href="#contato">'+X.faleComigo+'</a></div>';
+ $('#menu').querySelectorAll('[data-lang]').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang)})});
+ $('#faixa').setAttribute('aria-label',X.faixaAria);
+ $('#destEtiqueta').textContent=X.destEtiqueta;$('#destTitulo').innerHTML=X.destTitulo;$('#destTexto').textContent=X.destTexto;
+ $('#nichosEtiqueta').textContent=X.nichosEtiqueta;$('#nichosTitulo').textContent=X.nichosTitulo;
+ $('#feedbackEtiqueta').textContent=X.feedbackEtiqueta;$('#feedbackTitulo').innerHTML=X.feedbackTitulo;
+ $('#capaLeft').innerHTML='<h1>'+primeiro+'<span>'+D.nome.split(' ').slice(1).join(' ')+'</span></h1>'
+  +'<p class="capa-local">'+X.capaLocal.replace('{cidade}',D.cidade)+'</p>'
+  +'<p class="frase">'+D.frase+'</p>'
+  +'<div class="capa-btns"><a class="btn creme" href="#destaques">'+X.verVideos+'</a><a class="btn contorno-claro" href="#contato">'+X.falarComigo+'</a></div>';
+ $('#capaFoto').innerHTML='<img src="'+D.fotoCapa+'" alt="'+X.fotoDe+D.nome+'" onerror="this.parentElement.innerHTML=window.__lacunaCapa">';
+ $('#sobreWrap').innerHTML='<div class="prazer"><span class="etiqueta">'+X.sobreEtiqueta+'</span>'
+  +'<h2 class="sec-title">'+X.prazer+primeiro+'</h2><p class="subtitulo">'+X.subtitulo.replace('{cidade}',D.cidade)+'</p></div>'
+  +'<div class="sobre-grid"><div style="position:relative"><div class="selo-foto"><div class="foto-box">'
+  +'<img src="'+D.fotoSobre+'" alt="'+X.fotoSobreAlt.replace('{nome}',D.nome)+'" onerror="this.parentElement.innerHTML=window.__lacunaSobre"></div></div>'
+  +'<p class="foto-legenda">'+X.fotoLegenda+'</p></div>'
+  +'<div><h3 class="sobre-titulo">'+X.sobreTitulo+'</h3>'
+  +'<p class="sobre-texto">'+D.sobreTexto+'</p>'
+  +'<div class="diferenciais">'+D.diferenciais.map(function(d){return '<div class="dif"><b>'+d.titulo+'</b>'+d.texto+'</div>'}).join('')+'</div>'
+  +'<span class="pill-metodo">'+X.pillMetodo+'</span></div></div>';
+ const faixa=D.marcas.concat(X.faixaExtras);
+ $('#faixaTrack').innerHTML=faixa.map(function(m){return '<span>'+m+'</span>'}).join('<span class="sep" aria-hidden="true">·</span>');
+ const rotulos=X.rotulos;
+ $('#destFileira').innerHTML=D.destaques.map(function(v,i){return vidCard(v,{destaque:i===0,numero:'0'+(i+1),rotulo:rotulos[i],secao:'destaques'})}).join('');
+ renderNichos();
+ $('#bilhetes').innerHTML=D.elogios.map(function(e){
+  return e.texto?'<div class="bilhete"><blockquote>“'+e.texto+'”</blockquote><div class="marca">'+e.marca+'</div><p>'+(e.detalhe||'')+'</p></div>'
+  :'<div class="bilhete"><div class="vazio">'+X.bilheteVazio+'</div><div class="marca" style="margin-top:12px">'+X.nomeMarca+'</div></div>'}).join('');
+ $('#marcasLista').innerHTML=X.marcasAtendi+D.marcas.map(function(m){return '<b>'+m+'</b>'}).join(' · ');
+ const form=D.formspree?'<form class="orcamento" id="formOrc">'
+  +'<label>'+X.formNome+'<input required name="nome"></label><label>'+X.formEmpresa+'<input required name="empresa"></label>'
+  +'<label>'+X.formProduto+'<input required name="produto"></label><label>'+X.formPrazo+'<input required name="prazo"></label>'
+  +'<label>'+X.formWhats+'<input required name="whatsapp"></label>'
+  +'<input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">'
+  +'<button class="btn" type="submit">'+X.formBtn+'</button><p id="formMsg" style="grid-column:1/-1"></p></form>':'';
+ $('#contatoWrap').innerHTML='<span class="etiqueta">'+X.contatoEtiqueta+'</span>'
+  +'<h2 class="sec-title">'+X.contatoTitulo+'</h2>'
+  +'<p>'+X.contatoTexto.replace('{email}','<a href="mailto:'+D.email+'" data-track="contato" data-contato="E-mail" data-origem="seção de contato">'+D.email+'</a>')+'</p>'
+  +'<div class="contato-btns"><a class="btn" target="_blank" rel="noopener" data-track="contato" data-contato="WhatsApp" data-origem="seção de contato" href="'+waLink(D)+'">'+X.btnWhats+'</a>'
+  +'<a class="btn contorno" target="_blank" rel="noopener" data-track="contato" data-contato="Instagram" data-origem="seção de contato" href="https://instagram.com/'+D.instagram.replace('@','')+'">Instagram '+D.instagram+'</a></div>'
+  +form+'<div class="duvidas">'+D.duvidas.map(function(d){return '<div class="duvida"><b>'+d.pergunta+'</b>'+d.resposta+'</div>'}).join('')+'</div>';
+ const f=$('#formOrc');
+ if(f)f.addEventListener('submit',function(ev){ev.preventDefault();
+  fetch(D.formspree,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+  .then(function(r){if(!r.ok)throw new Error('erro');f.outerHTML='<p><b>'+X.formOk+'</b></p>'})
+  .catch(function(){$('#formMsg').innerHTML=X.formErroTexto+'<a target="_blank" rel="noopener" href="'+waLink(D)+'">'+X.formErroLink+'</a>.'})});
+ $('#rodape').innerHTML='<div class="wrap"><p class="italico">'+D.nome+'</p><p>'+X.rodapeLinha.replace('{cidade}',D.cidade)+'</p></div>';
+ $('#waFloat').href=waLink(D);
+ if(D.umami&&!window.__umami){window.__umami=true;const s=document.createElement('script');s.src='https://cloud.umami.is/script.js';s.setAttribute('data-website-id',D.umami);s.defer=true;s.onload=flushUmami;document.head.appendChild(s)}}
+function renderNichos(){const D=DADOS,params=new URLSearchParams(location.search);
+ let ativo=NICHO_ATIVO||slug(params.get('c')||D.nichos[0].nome);
+ if(!D.nichos.some(function(n){return slug(n.nome)===ativo}))ativo=slug(D.nichos[0].nome);
+ function mostrar(nome){ativo=nome;NICHO_ATIVO=nome;
+  $('#abas').innerHTML=D.nichos.map(function(n){return '<button class="aba'+(slug(n.nome)===ativo?' ativa':'')+'" role="tab" data-nicho="'+slug(n.nome)+'">'+trNicho(n.nome)+'</button>'}).join('');
+  $('#abas').querySelectorAll('.aba').forEach(function(b){b.addEventListener('click',function(){mostrar(b.dataset.nicho)})});
+  const nicho=D.nichos.find(function(n){return slug(n.nome)===ativo}),aviso=$('#nichoAviso');
+  if(nicho.videos.length<3){aviso.hidden=false;aviso.textContent=t().avisoNichos}else aviso.hidden=true;
+  $('#nichoGrade').innerHTML=nicho.videos.length?nicho.videos.map(function(v){return vidCard(v,{secao:'nichos: '+nicho.nome})}).join('')
+   :vidCard({titulo:t().videoNicho,nicho:nicho.nome,formato:'review',video:'',res:''},{});
+}
+ mostrar(ativo);
+ if(params.get('c')&&!window.__rolouNicho){window.__rolouNicho=true;setTimeout(function(){$('#nichos').scrollIntoView({behavior:'smooth'})},150)}}
+function setLacunas(){window.__lacunaCapa=lacuna(t().lacunaCapa,'assets/asset-02.jpg');
+ window.__lacunaSobre=lacuna(t().lacunaSobre,'assets/asset-03.jpg')}
+</script>
+<script>
+/* ===== DADOS: troque tudo aqui ===== */
+const DADOS = {
+  nome: "Anne Rodrigues", // nome exibido (capa, título e rodapé)
+  instagram: "@annerodrigues_ugc", // Instagram com @
+  whatsapp: "71992210399", // WhatsApp com DDD, só números (vazio = botão vira e-mail)
+  email: "annerodrigues.ugc@gmail.com", // e-mail de contato
+  site: "", // link publicado (depois troque https://annerodriguesugc.github.io no head)
+  formspree: "", // endereço do Formspree; vazio = formulário escondido
+  umami: "b3e4a5c2-5830-41aa-a0f6-69b9ebec7e00", // Website ID do Umami Cloud da Anne
+  cidade: "Salvador",
+  nichosResumo: "beleza, skincare e tech",
+  frase: "Gravo vídeos de beleza e tech como quem indica para uma amiga: naturais, diretos e feitos pra vender.",
+  fotoCapa: "assets/asset-02.jpg",
+  fotoSobre: "assets/asset-03.jpg",
+  sobreTexto: "Sou Anne Rodrigues, criadora UGC de Salvador (BA). Gravo no meu dia a dia, testando produtos de beleza, skincare e ferramentas de tech do jeito que eu realmente uso — por isso as marcas desses nichos combinam comigo: o vídeo sai natural, direto e com cara de indicação de amiga, que é o que faz o público confiar e comprar.",
+  diferenciais: [
+    { titulo: "Estudo a dor do cliente", texto: "Estudo a dor do cliente da marca antes de escrever qualquer linha." },
+    { titulo: "Roteiro aprovado antes", texto: "Roteiro meu, aprovado pela marca antes de gravar. Sem surpresa na entrega." },
+    { titulo: "Pronto pra anúncio", texto: "Edição pronta pra anúncio, com gancho forte e som tratado." }
+  ],
+  destaques: [ // os 3 melhores vídeos; res = resultado real, senão ""
+    { titulo: "Sérum Corporal Glicólico Dove", nicho: "beleza", formato: "review", video: "assets/asset-01.mp4", capa: "assets/asset-07.jpg", res: "", metricas: [{ valor: "219", rotulo: "visualizações" }, { valor: "16", rotulo: "curtidas" }] },
+    { titulo: "Óculos Zoos", nicho: "beleza", formato: "ADS", video: "assets/asset-08.mp4", capa: "assets/asset-09.jpg", res: "", metricas: [{ valor: "132", rotulo: "visualizações" }, { valor: "9", rotulo: "curtidas" }, { valor: "6", rotulo: "comentários" }] },
+    { titulo: "App Thea", nicho: "tech", formato: "tutorial", video: "assets/asset-10.mp4", capa: "assets/asset-11.jpg", res: "", metricas: [{ valor: "252", rotulo: "visualizações" }, { valor: "17", rotulo: "curtidas" }, { valor: "8", rotulo: "comentários" }] }
+  ],
+  nichos: [ // vídeos por nicho; mínimo 3 por nicho
+    { nome: "beleza", videos: [
+      { titulo: "Sérum Corporal Glicólico Dove", nicho: "beleza", formato: "review", video: "assets/asset-01.mp4", capa: "assets/asset-07.jpg", res: "" },
+      { titulo: "Óculos Zoos", nicho: "beleza", formato: "ADS", video: "assets/asset-08.mp4", capa: "assets/asset-09.jpg", res: "" },
+      { titulo: "Óculos Zoos", nicho: "beleza", formato: "ADS", video: "assets/asset-16.mp4", capa: "assets/asset-17.jpg", res: "" },
+      { titulo: "Copo Romantic Crown", nicho: "beleza", formato: "review", video: "assets/asset-18.mp4", capa: "assets/asset-19.jpg", res: "" }
+    ] },
+    { nome: "skincare", videos: [
+      { titulo: "Sérum Corporal Glicólico Dove", nicho: "skincare", formato: "review", video: "assets/asset-01.mp4", capa: "assets/asset-07.jpg", res: "" },
+      { titulo: "Máscara facial Baroness", nicho: "skincare", formato: "nativo", video: "assets/asset-22.mp4", capa: "assets/asset-23.jpg", res: "" },
+      { titulo: "Mousse de limpeza facial Phállebeauty", nicho: "skincare", formato: "review", video: "assets/asset-24.mp4", capa: "assets/asset-25.jpg", res: "" }
+    ] },
+    { nome: "tech", videos: [
+      { titulo: "App Thea", nicho: "tech", formato: "tutorial", video: "assets/asset-10.mp4", capa: "assets/asset-11.jpg", res: "" },
+      { titulo: "Headphone Bluetooth", nicho: "tech", formato: "review", video: "assets/asset-28.mp4", capa: "assets/asset-29.jpg", res: "" },
+      { titulo: "Microfone Bluetooth: antes e depois do áudio", nicho: "tech", formato: "review", video: "assets/asset-30.mp4", capa: "assets/asset-31.jpg", res: "" }
+    ] }
+  ],
+  elogios: [ // depoimentos REAIS; seção escondida até haver um real
+    { texto: "", marca: "", detalhe: "" },
+    { texto: "", marca: "", detalhe: "" },
+    { texto: "", marca: "", detalhe: "" }
+  ],
+  marcas: ["Zoos"], // marcas já atendidas (logos opcionais em assets/logos)
+  duvidas: [
+    { pergunta: "Onde posso usar o conteúdo?", resposta: "Nas redes sociais da marca, em tráfego pago, site, e-commerce e marketplace, conforme o período de uso combinado antes da gravação." },
+    { pergunta: "Por quanto tempo posso usar?", resposta: "Uso orgânico e tráfego pago com prazos combinados na proposta, antes da gravação." },
+    { pergunta: "Tem exclusividade?", resposta: "Exclusividade no seu nicho pede um investimento extra, combinado na proposta antes da gravação." },
+    { pergunta: "Qual o prazo de entrega?", resposta: "O prazo é combinado na proposta, antes da gravação, contando depois que o produto e o briefing chegam." }
+  ]
+};
+render();
+</script>
+</body>
+</html>
