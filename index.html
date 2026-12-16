@@ -147,9 +147,10 @@ footer p+p{font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:
 <div class="faixa" id="faixa" aria-label="Marcas atendidas e agenda"><div class="faixa-track" id="faixaTrack"></div></div>
 <section class="destaques-sec" id="destaques"><div class="wrap">
  <span class="etiqueta" id="destEtiqueta">Destaques</span>
- <h2 class="sec-title" id="destTitulo">Meus destaques <span class="italico" style="text-transform:none">(os melhores)</span></h2>
- <p id="destTexto">Os melhores na frente, não os mais recentes. Toque em um vídeo para abrir e assistir com som.</p>
+ <h2 class="sec-title" id="destTitulo">Vídeos que vendem <span class="italico" style="text-transform:none">sem parecer anúncio</span></h2>
+ <p id="destTexto">Toque para assistir com som. Cada formato pode ser adaptado ao seu produto.</p>
  <div class="dest-fileira" id="destFileira"></div>
+ <p style="margin-top:36px"><a class="btn creme" id="ctaDestaques" href="#contato">Quero um vídeo assim para minha marca</a></p>
 </div></section>
 <section id="nichos"><div class="wrap">
  <span class="etiqueta" id="nichosEtiqueta">Conteúdo por nichos</span>
@@ -180,16 +181,16 @@ const TEXTOS={
   capaLocal:'{cidade}, Bahia',verVideos:'Ver meus melhores vídeos',falarComigo:'Falar comigo',fotoDe:'Foto de ',fotoSobreAlt:'Foto de {nome} no dia a dia',
   sobreEtiqueta:'Sobre mim',prazer:'Prazer, ',subtitulo:'criadora UGC de {cidade} (BA) · beleza, skincare e tech',fotoLegenda:'que bom que você veio!',
   sobreTitulo:'Conteúdo que parece <span class="italico">conversa</span><br><span class="marca-texto">e vende como anúncio</span>',
-  pillMetodo:'Formada no Método Profissão do Futuro · aluna da Rafa Chagas',
+  pillMetodo:'UGC de beleza e tech · roteiro, gravação e entrega prontos para anúncio',
   faixaAria:'Marcas atendidas e agenda',faixaExtras:['agenda aberta','vídeo que vende','brilho da rafa'],
-  destEtiqueta:'Destaques',destTitulo:'Meus destaques <span class="italico" style="text-transform:none">(os melhores)</span>',
-  destTexto:'Os melhores na frente, não os mais recentes. Toque em um vídeo para abrir e assistir com som.',
-  rotulos:['o mais forte','queridinho','pra testar'],
-  nichosEtiqueta:'Conteúdo por nichos',nichosTitulo:'Ache o vídeo do seu nicho',avisoNichos:'mínimo 3 vídeos: com menos, tire o nicho',videoNicho:'Vídeo do nicho',
+  destEtiqueta:'Destaques',destTitulo:'Vídeos que vendem <span class="italico" style="text-transform:none">sem parecer anúncio</span>',
+  destTexto:'Toque para assistir com som. Cada formato pode ser adaptado ao seu produto.',ctaDestaques:'Quero um vídeo assim para minha marca',
+  rotulos:['antes e depois','textura que vende','review sincero','trabalho para marca'],
+  nichosEtiqueta:'Conteúdo por nichos',nichosTitulo:'Seu produto, no formato certo',avisoNichos:'mínimo 3 vídeos: com menos, tire o nicho',videoNicho:'Vídeo do nicho',
   feedbackEtiqueta:'Feedback',feedbackTitulo:'O que as marcas <span class="italico">falam</span>',
   bilheteVazio:'Cole aqui a frase ou o print real da marca',nomeMarca:'nome da marca',marcasAtendi:'Marcas que já atendi: ',
-  contatoEtiqueta:'Contato',contatoTitulo:'Bora trabalhar <span class="italico">juntas?</span>',
-  contatoTexto:'Me chama no WhatsApp ou no Instagram que eu respondo com proposta e prazos. E-mail: {email}',
+  contatoEtiqueta:'Contato',contatoTitulo:'Vamos criar o próximo <span class="italico">vídeo da sua marca?</span>',
+  contatoTexto:'Me chama no WhatsApp com seu produto e prazo. Respondo com proposta, formatos e valores. E-mail: {email}',
   btnWhats:'Chamar no WhatsApp',
   formNome:'Seu nome',formEmpresa:'Empresa / marca',formProduto:'Produto',formPrazo:'Prazo que você precisa',formWhats:'Seu WhatsApp',formBtn:'Pedir orçamento',
   formOk:'Recebi! Te chamo em breve.',formErroTexto:'Não consegui enviar agora. ',formErroLink:'Me chama no WhatsApp',
@@ -203,12 +204,12 @@ const TEXTOS={
   capaLocal:'{cidade}, Bahia · Brazil',verVideos:'See my best videos',falarComigo:'Talk to me',fotoDe:'Photo of ',fotoSobreAlt:'Photo of {nome} in her everyday life',
   sobreEtiqueta:'About me',prazer:'Nice to meet you, ',subtitulo:'UGC creator from {cidade} (BA), Brazil · beauty, skincare and tech',fotoLegenda:"so glad you're here!",
   sobreTitulo:'Content that feels like a <span class="italico">conversation</span><br><span class="marca-texto">and sells like an ad</span>',
-  pillMetodo:'Graduated from Método Profissão do Futuro · Rafa Chagas student',
+  pillMetodo:'Beauty and tech UGC · script, filming and ad-ready delivery',
   faixaAria:'Brands worked with and availability',faixaExtras:['now booking','videos that sell',"Rafa's glow"],
-  destEtiqueta:'Highlights',destTitulo:'My highlights <span class="italico" style="text-transform:none">(the best ones)</span>',
-  destTexto:'The best up front, not the most recent. Tap a video to open and watch with sound.',
-  rotulos:['the strongest','the favorite','try this one'],
-  nichosEtiqueta:'Content by niche',nichosTitulo:'Find the video for your niche',avisoNichos:'minimum 3 videos: with fewer, remove the niche',videoNicho:'Niche video',
+  destEtiqueta:'Highlights',destTitulo:'Videos that sell <span class="italico" style="text-transform:none">without looking like ads</span>',
+  destTexto:'Tap to watch with sound. Every format can be adapted to your product.',ctaDestaques:'I want a video like this for my brand',
+  rotulos:['before and after','texture that sells','honest review','brand work'],
+  nichosEtiqueta:'Content by niche',nichosTitulo:'Your product, in the right format',avisoNichos:'minimum 3 videos: with fewer, remove the niche',videoNicho:'Niche video',
   feedbackEtiqueta:'Feedback',feedbackTitulo:'What brands <span class="italico">say</span>',
   bilheteVazio:"Paste the brand's real quote or screenshot here",nomeMarca:'brand name',marcasAtendi:"Brands I've worked with: ",
   contatoEtiqueta:'Contact',contatoTitulo:"Let's work <span class=\"italico\">together?</span>",
@@ -288,7 +289,7 @@ function render(){const D=LANG==='en'?Object.assign({},DADOS,EN_DADOS):DADOS,pri
   +'<a class="btn" href="#contato">'+X.faleComigo+'</a></div>';
  $('#menu').querySelectorAll('[data-lang]').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang)})});
  $('#faixa').setAttribute('aria-label',X.faixaAria);
- $('#destEtiqueta').textContent=X.destEtiqueta;$('#destTitulo').innerHTML=X.destTitulo;$('#destTexto').textContent=X.destTexto;
+ $('#destEtiqueta').textContent=X.destEtiqueta;$('#destTitulo').innerHTML=X.destTitulo;$('#destTexto').textContent=X.destTexto;$('#ctaDestaques').textContent=X.ctaDestaques;
  $('#nichosEtiqueta').textContent=X.nichosEtiqueta;$('#nichosTitulo').textContent=X.nichosTitulo;
  $('#feedbackEtiqueta').textContent=X.feedbackEtiqueta;$('#feedbackTitulo').innerHTML=X.feedbackTitulo;
  $('#capaLeft').innerHTML='<h1>'+primeiro+'<span>'+D.nome.split(' ').slice(1).join(' ')+'</span></h1>'
@@ -371,16 +372,16 @@ const DADOS = {
     { titulo: "Roteiro aprovado antes", texto: "Roteiro meu, aprovado pela marca antes de gravar. Sem surpresa na entrega." },
     { titulo: "Pronto pra anúncio", texto: "Edição pronta pra anúncio, com gancho forte e som tratado." }
   ],
-  destaques: [ // os 3 melhores vídeos; res = resultado real, senão ""
+  destaques: [ // um por nicho + trabalho para marca; res = selo, senão ""
+    { titulo: "Microfone Bluetooth: antes e depois do áudio", nicho: "tech", formato: "review", video: "assets/asset-30.mp4", capa: "assets/asset-31.jpg", res: "", metricas: [] },
+    { titulo: "Mousse de limpeza facial Phállebeauty", nicho: "skincare", formato: "review", video: "assets/asset-24.mp4", capa: "assets/asset-25.jpg", res: "", metricas: [] },
     { titulo: "Sérum Corporal Glicólico Dove", nicho: "beleza", formato: "review", video: "assets/asset-01.mp4", capa: "assets/asset-07.jpg", res: "", metricas: [{ valor: "219", rotulo: "visualizações" }, { valor: "16", rotulo: "curtidas" }] },
-    { titulo: "Óculos Zoos", nicho: "beleza", formato: "ADS", video: "assets/asset-08.mp4", capa: "assets/asset-09.jpg", res: "", metricas: [{ valor: "132", rotulo: "visualizações" }, { valor: "9", rotulo: "curtidas" }, { valor: "6", rotulo: "comentários" }] },
-    { titulo: "App Thea", nicho: "tech", formato: "tutorial", video: "assets/asset-10.mp4", capa: "assets/asset-11.jpg", res: "", metricas: [{ valor: "252", rotulo: "visualizações" }, { valor: "17", rotulo: "curtidas" }, { valor: "8", rotulo: "comentários" }] }
+    { titulo: "Óculos Zoos", nicho: "beleza", formato: "ADS", video: "assets/asset-08.mp4", capa: "assets/asset-09.jpg", res: "marca atendida", metricas: [{ valor: "132", rotulo: "visualizações" }, { valor: "9", rotulo: "curtidas" }, { valor: "6", rotulo: "comentários" }] }
   ],
   nichos: [ // vídeos por nicho; mínimo 3 por nicho
     { nome: "beleza", videos: [
-      { titulo: "Sérum Corporal Glicólico Dove", nicho: "beleza", formato: "review", video: "assets/asset-01.mp4", capa: "assets/asset-07.jpg", res: "" },
       { titulo: "Óculos Zoos", nicho: "beleza", formato: "ADS", video: "assets/asset-08.mp4", capa: "assets/asset-09.jpg", res: "" },
-      { titulo: "Óculos Zoos", nicho: "beleza", formato: "ADS", video: "assets/asset-16.mp4", capa: "assets/asset-17.jpg", res: "" },
+      { titulo: "Óculos Zoos: outro formato", nicho: "beleza", formato: "ADS", video: "assets/asset-16.mp4", capa: "assets/asset-17.jpg", res: "" },
       { titulo: "Copo Romantic Crown", nicho: "beleza", formato: "review", video: "assets/asset-18.mp4", capa: "assets/asset-19.jpg", res: "" }
     ] },
     { nome: "skincare", videos: [
@@ -389,9 +390,9 @@ const DADOS = {
       { titulo: "Mousse de limpeza facial Phállebeauty", nicho: "skincare", formato: "review", video: "assets/asset-24.mp4", capa: "assets/asset-25.jpg", res: "" }
     ] },
     { nome: "tech", videos: [
+      { titulo: "Microfone Bluetooth: antes e depois do áudio", nicho: "tech", formato: "review", video: "assets/asset-30.mp4", capa: "assets/asset-31.jpg", res: "" },
       { titulo: "App Thea", nicho: "tech", formato: "tutorial", video: "assets/asset-10.mp4", capa: "assets/asset-11.jpg", res: "" },
-      { titulo: "Headphone Bluetooth", nicho: "tech", formato: "review", video: "assets/asset-28.mp4", capa: "assets/asset-29.jpg", res: "" },
-      { titulo: "Microfone Bluetooth: antes e depois do áudio", nicho: "tech", formato: "review", video: "assets/asset-30.mp4", capa: "assets/asset-31.jpg", res: "" }
+      { titulo: "Headphone Bluetooth", nicho: "tech", formato: "review", video: "assets/asset-28.mp4", capa: "assets/asset-29.jpg", res: "" }
     ] }
   ],
   elogios: [ // depoimentos REAIS; seção escondida até haver um real
@@ -401,10 +402,10 @@ const DADOS = {
   ],
   marcas: ["Zoos"], // marcas já atendidas (logos opcionais em assets/logos)
   duvidas: [
-    { pergunta: "Onde posso usar o conteúdo?", resposta: "Nas redes sociais da marca, em tráfego pago, site, e-commerce e marketplace, conforme o período de uso combinado antes da gravação." },
-    { pergunta: "Por quanto tempo posso usar?", resposta: "Uso orgânico e tráfego pago com prazos combinados na proposta, antes da gravação." },
-    { pergunta: "Tem exclusividade?", resposta: "Exclusividade no seu nicho pede um investimento extra, combinado na proposta antes da gravação." },
-    { pergunta: "Qual o prazo de entrega?", resposta: "O prazo é combinado na proposta, antes da gravação, contando depois que o produto e o briefing chegam." }
+    { pergunta: "Onde posso usar o conteúdo?", resposta: "Nas redes da marca, em tráfego pago, site, e-commerce e marketplace, pelo período contratado." },
+    { pergunta: "Por quanto tempo posso usar?", resposta: "O período de uso orgânico e de tráfego pago é fechado na proposta, antes de eu gravar." },
+    { pergunta: "Tem exclusividade?", resposta: "Disponível por nicho, com investimento adicional definido na proposta." },
+    { pergunta: "Qual o prazo de entrega?", resposta: "Contado a partir da chegada do produto e do briefing, com data fechada na proposta." }
   ]
 };
 render();
