@@ -106,6 +106,7 @@ header{background:var(--vinho);padding:22px 0}
 .aba.ativa{background:var(--vinho);border-color:var(--vinho);color:var(--creme)}
 .aviso{font-size:14px;color:var(--vinho);margin:14px 0 0}
 .grade{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:32px}
+.servicos-sec{background:var(--creme-claro)}.servicos-sec .diferenciais{margin-top:36px}.tech-formatos{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.tech-formatos span{border:1px solid var(--vinho);color:var(--vinho);border-radius:999px;padding:7px 16px;font-weight:600;font-size:13px;letter-spacing:.06em}
 .feedback{background:var(--vinho);color:var(--creme)}
 .feedback .sec-title .italico{color:var(--dourado);font-size:46px}
 .bilhetes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
@@ -159,6 +160,15 @@ footer p+p{font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:
  <p class="aviso" id="nichoAviso" hidden></p>
  <div class="grade" id="nichoGrade"></div>
 </div></section>
+<section class="servicos-sec" id="servicos"><div class="wrap">
+ <span class="etiqueta" id="servEtiqueta">Serviços</span>
+ <h2 class="sec-title" id="servTitulo">O que eu entrego</h2>
+ <p id="servTexto" style="max-width:62ch">Vídeo avulso ou pacotes mensais, com roteiro aprovado antes de gravar e arquivo pronto para orgânico e anúncio.</p>
+ <div class="diferenciais" id="servGrade"></div>
+ <h3 class="sobre-titulo" id="techTitulo" style="margin-top:48px">Para marcas de tecnologia</h3>
+ <p id="techTexto" style="max-width:62ch">Reviews, demonstrações e tutoriais com linguagem de amiga, para produto físico e aplicativo.</p>
+ <div class="tech-formatos" id="techFormatos"></div>
+</div></section>
 <!-- Depoimentos escondidos até haver depoimento real: para voltar, tire o hidden da section e o link no menu. -->
 <section class="feedback" id="feedback" hidden><div class="wrap">
  <span class="etiqueta" id="feedbackEtiqueta">Feedback</span>
@@ -185,6 +195,10 @@ const TEXTOS={
   faixaAria:'Marcas atendidas e agenda',faixaExtras:['agenda aberta','vídeo que vende','brilho da rafa'],
   destEtiqueta:'Destaques',destTitulo:'Vídeos que vendem <span class="italico" style="text-transform:none">sem parecer anúncio</span>',
   destTexto:'Toque para assistir com som. Cada formato pode ser adaptado ao seu produto.',ctaDestaques:'Quero um vídeo assim para minha marca',
+  servEtiqueta:'Serviços',servTitulo:'O que eu entrego',servTexto:'Vídeo avulso ou pacotes mensais, com roteiro aprovado antes de gravar e arquivo pronto para orgânico e anúncio.',
+  servicos:[{t:'Vídeo UGC',d:'Review, tutorial e antes e depois, gravados como indicação de amiga.'},{t:'Pronto para anúncio',d:'Gancho forte, som tratado e arquivo entregue para tráfego pago.'},{t:'Pacotes mensais',d:'Constância de conteúdo para marcas que precisam de vídeos toda semana.'}],
+  techTitulo:'Para marcas de tecnologia',techTexto:'Reviews, demonstrações e tutoriais com linguagem de amiga, para produto físico e aplicativo.',
+  techFormatos:['Review de produto','Unboxing','Demonstração de funcionalidade','Tutorial','Experiência de uso','Vídeo para anúncio'],
   rotulos:['antes e depois','textura que vende','review sincero','trabalho para marca'],
   nichosEtiqueta:'Conteúdo por nichos',nichosTitulo:'Seu produto, no formato certo',avisoNichos:'mínimo 3 vídeos: com menos, tire o nicho',videoNicho:'Vídeo do nicho',
   feedbackEtiqueta:'Feedback',feedbackTitulo:'O que as marcas <span class="italico">falam</span>',
@@ -208,6 +222,10 @@ const TEXTOS={
   faixaAria:'Brands worked with and availability',faixaExtras:['now booking','videos that sell',"Rafa's glow"],
   destEtiqueta:'Highlights',destTitulo:'Videos that sell <span class="italico" style="text-transform:none">without looking like ads</span>',
   destTexto:'Tap to watch with sound. Every format can be adapted to your product.',ctaDestaques:'I want a video like this for my brand',
+  servEtiqueta:'Services',servTitulo:'What I deliver',servTexto:'Single videos or monthly packages, with the script approved before filming and files ready for organic and ads.',
+  servicos:[{t:'UGC video',d:'Reviews, tutorials and before-and-after, filmed like a friend\'s recommendation.'},{t:'Ad-ready',d:'Strong hook, clean audio and files delivered for paid traffic.'},{t:'Monthly packages',d:'Consistent content for brands that need videos every week.'}],
+  techTitulo:'For tech brands',techTexto:'Reviews, demos and tutorials in a friendly tone, for physical products and apps.',
+  techFormatos:['Product review','Unboxing','Feature demo','Tutorial','Real-use experience','Ad video'],
   rotulos:['before and after','texture that sells','honest review','brand work'],
   nichosEtiqueta:'Content by niche',nichosTitulo:'Your product, in the right format',avisoNichos:'minimum 3 videos: with fewer, remove the niche',videoNicho:'Niche video',
   feedbackEtiqueta:'Feedback',feedbackTitulo:'What brands <span class="italico">say</span>',
@@ -290,6 +308,10 @@ function render(){const D=LANG==='en'?Object.assign({},DADOS,EN_DADOS):DADOS,pri
  $('#menu').querySelectorAll('[data-lang]').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang)})});
  $('#faixa').setAttribute('aria-label',X.faixaAria);
  $('#destEtiqueta').textContent=X.destEtiqueta;$('#destTitulo').innerHTML=X.destTitulo;$('#destTexto').textContent=X.destTexto;$('#ctaDestaques').textContent=X.ctaDestaques;
+ $('#servEtiqueta').textContent=X.servEtiqueta;$('#servTitulo').textContent=X.servTitulo;$('#servTexto').textContent=X.servTexto;
+ $('#servGrade').innerHTML=X.servicos.map(function(v){return '<div class="dif"><b>'+v.t+'</b>'+v.d+'</div>'}).join('');
+ $('#techTitulo').textContent=X.techTitulo;$('#techTexto').textContent=X.techTexto;
+ $('#techFormatos').innerHTML=X.techFormatos.map(function(f){return '<span>'+f+'</span>'}).join('');
  $('#nichosEtiqueta').textContent=X.nichosEtiqueta;$('#nichosTitulo').textContent=X.nichosTitulo;
  $('#feedbackEtiqueta').textContent=X.feedbackEtiqueta;$('#feedbackTitulo').innerHTML=X.feedbackTitulo;
  $('#capaLeft').innerHTML='<h1>'+primeiro+'<span>'+D.nome.split(' ').slice(1).join(' ')+'</span></h1>'
