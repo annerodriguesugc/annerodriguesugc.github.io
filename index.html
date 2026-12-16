@@ -10,7 +10,8 @@
 <meta property="og:description" content="Gravo vídeos de beleza e tech como quem indica para uma amiga: naturais, diretos e feitos pra vender.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://annerodriguesugc.github.io">
-<meta property="og:image" content="https://annerodriguesugc.github.io/assets/capa.jpg">
+<meta property="og:image" content="https://annerodriguesugc.github.io/assets/asset-02.jpg">
+<link rel="preload" as="image" href="assets/asset-02.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Josefin+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -68,7 +69,7 @@ header{background:var(--vinho);padding:22px 0}
 .foto-legenda{font-family:'Instrument Serif',serif;font-style:italic;font-size:19px;color:var(--vinho);margin-top:14px}
 .sobre-titulo{font-family:'Instrument Serif',serif;text-transform:uppercase;letter-spacing:.02em;font-size:36px;line-height:1.15;font-weight:400;margin-bottom:20px}
 .sobre-titulo .italico{font-size:38px;color:var(--vinho)}
-.marca-texto{background:linear-gradient(transparent 62%,var(--dourado-claro) 62%);padding:0 4px}
+.marca-texto{background:var(--dourado-claro);color:var(--vinho);padding:0 8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .sobre-texto{max-width:62ch;margin-bottom:30px}
 .diferenciais{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:28px}
 .dif{background:var(--creme-claro);border:1px solid var(--linha);border-radius:8px;padding:20px;font-size:14.5px}
@@ -86,7 +87,7 @@ header{background:var(--vinho);padding:22px 0}
 .vid-box{display:block;position:relative;aspect-ratio:9/16;overflow:hidden;background:var(--preto);border-radius:4px;cursor:pointer;text-decoration:none}
 .vid-box img{width:100%;height:100%;object-fit:cover}
 .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
-.play span{background:var(--dourado);border-radius:50%;width:54px;height:54px;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(17,17,17,.25)}
+.play span{background:var(--dourado);border-radius:50%;width:44px;height:44px;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(17,17,17,.25)}
 .play span::after{content:'';border-left:15px solid var(--preto);border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
 .selo-res{position:absolute;top:10px;right:10px;background:var(--dourado);color:var(--preto);border-radius:999px;padding:5px 12px;font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;z-index:2}
 .vid-meta{padding:16px 4px 6px}
@@ -129,8 +130,8 @@ footer p+p{font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:
 .wa-float{position:fixed;right:18px;bottom:calc(18px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));z-index:50;background:var(--vinho);color:var(--creme);border:1px solid var(--creme);border-radius:999px;box-shadow:0 12px 28px rgba(17,17,17,.25);padding:11px 20px;font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
 :focus-visible{outline:2px solid var(--vinho);outline-offset:2px}
 .vid-box:focus-visible{outline:3px solid var(--dourado);outline-offset:2px}
-@media(max-width:900px){.capa-grid{grid-template-columns:1fr;min-height:0}.capa-foto{order:-1;height:58svh;min-height:460px;border-left:0;border-bottom:4px solid var(--dourado)}.capa-texto{padding:48px 32px 56px}.sobre-grid{grid-template-columns:1fr;gap:36px}.grade{grid-template-columns:repeat(2,1fr)}.bilhetes,.diferenciais{grid-template-columns:1fr}}
-@media(max-width:520px){.wrap{padding:0 16px}section{padding:56px 0}.capa{padding:0}.sec-title{font-size:32px}.capa-foto{height:56svh;min-height:420px}.capa-texto{padding:40px 20px 48px}.capa-texto::before{margin-bottom:20px}.capa h1{font-size:clamp(44px,13vw,56px);margin-bottom:18px}.capa-local{font-size:12px;letter-spacing:.2em;margin:-4px 0 20px}.capa .frase{font-size:23px}.capa-btns{margin-top:28px}.menu{padding:10px 12px;flex-wrap:nowrap;gap:8px}.logo{font-size:13px;letter-spacing:.02em}.menu-acoes{gap:8px;margin-left:auto}.menu .btn{padding:8px 11px;font-size:11px;white-space:nowrap}.lang-toggle button{padding:8px 9px;font-size:11px}.menu-links{display:none}.dest-fileira{display:grid;grid-template-columns:1fr 1fr;gap:14px}.vid-card{padding:10px}.vid-num{font-size:22px}.vid-rotulo{font-size:18px}.vid-titulo{font-size:14px}.vid-metricas li{font-size:12px}.vid-metricas b{font-size:18px}.grade{grid-template-columns:1fr 1fr;gap:14px}.wa-float{padding:9px 14px;font-size:12px}.duvidas,.orcamento{grid-template-columns:1fr}.faixa-track{font-size:17px;gap:8px 18px}}
+@media(max-width:900px){.capa-grid{grid-template-columns:1fr;min-height:0}.capa-foto{order:-1;height:42svh;min-height:320px;border-left:0;border-bottom:4px solid var(--dourado)}.capa-texto{padding:48px 32px 56px}.sobre-grid{grid-template-columns:1fr;gap:36px}.grade{grid-template-columns:repeat(2,1fr)}.bilhetes,.diferenciais{grid-template-columns:1fr}}
+@media(max-width:520px){.wrap{padding:0 16px}section{padding:56px 0}.capa{padding:0}.sec-title{font-size:32px}.capa-foto{height:40svh;min-height:300px}.capa-texto{padding:32px 20px 40px}.capa-texto::before{margin-bottom:20px}.capa h1{font-size:clamp(40px,11.5vw,50px);margin-bottom:14px}.capa-local{font-size:12px;letter-spacing:.2em;margin:-4px 0 20px}.capa .frase{font-size:21px;line-height:1.32}.capa-btns{margin-top:22px}.menu{padding:10px 12px;flex-wrap:nowrap;gap:8px}.logo{font-size:13px;letter-spacing:.02em}.menu-acoes{gap:8px;margin-left:auto}.menu .btn{padding:8px 11px;font-size:11px;white-space:nowrap}.lang-toggle button{padding:8px 9px;font-size:11px}.menu-links{display:none}.dest-fileira{display:grid;grid-template-columns:1fr 1fr;gap:14px}.vid-card{padding:10px}.vid-num{font-size:22px}.vid-rotulo{font-size:18px}.vid-titulo{font-size:14px}.vid-metricas li{font-size:12px}.vid-metricas b{font-size:18px}.grade{grid-template-columns:1fr 1fr;gap:14px}.wa-float{padding:9px 14px;font-size:12px}.duvidas,.orcamento{grid-template-columns:1fr}.faixa-track{font-size:17px;gap:8px 18px}}
 @media(max-width:400px){.menu{flex-wrap:wrap;row-gap:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.aba,.lang-toggle button{transition:none}}
 </style>
