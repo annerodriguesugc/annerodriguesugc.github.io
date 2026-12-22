@@ -187,8 +187,8 @@ let LANG=(new URLSearchParams(location.search).get('lang')==='en')?'en':'pt';
 let NICHO_ATIVO=null;
 const TEXTOS={
  pt:{tituloPagina:'Anne Rodrigues — portfólio UGC',metaDescricao:'UGC creator de beleza, skincare e tech em Salvador. Vídeos naturais, diretos e feitos pra vender.',
-  menuAria:'Menu principal',idiomaAria:'Idioma / Language',navSobre:'Sobre mim',navDestaques:'Destaques',navNichos:'Nichos',navContato:'Contato',faleComigo:'fale comigo',
-  capaLocal:'{cidade}, Bahia',verVideos:'Ver meus melhores vídeos',falarComigo:'Falar comigo',fotoDe:'Foto de ',fotoSobreAlt:'Foto de {nome} no dia a dia',
+  menuAria:'Menu principal',idiomaAria:'Idioma / Language',navSobre:'Sobre mim',navDestaques:'Destaques',navNichos:'Nichos',navContato:'Contato',faleComigo:'pedir orçamento',
+  capaLocal:'{cidade}, Bahia',verVideos:'Ver meus melhores vídeos',falarComigo:'Pedir orçamento',fotoDe:'Foto de ',fotoSobreAlt:'Foto de {nome} no dia a dia',
   sobreEtiqueta:'Sobre mim',prazer:'Prazer, ',subtitulo:'criadora UGC de {cidade} (BA) · beleza, skincare e tech',fotoLegenda:'que bom que você veio!',
   sobreTitulo:'Conteúdo que parece <span class="italico">conversa</span><br><span class="marca-texto">e vende como anúncio</span>',
   pillMetodo:'UGC de beleza e tech · roteiro, gravação e entrega prontos para anúncio',
@@ -205,17 +205,17 @@ const TEXTOS={
   bilheteVazio:'Cole aqui a frase ou o print real da marca',nomeMarca:'nome da marca',marcasAtendi:'Marcas que já atendi: ',
   contatoEtiqueta:'Contato',contatoTitulo:'Vamos criar o próximo <span class="italico">vídeo da sua marca?</span>',
   contatoTexto:'Me chama no WhatsApp com seu produto e prazo. Respondo com proposta, formatos e valores. E-mail: {email}',
-  btnWhats:'Chamar no WhatsApp',
+  btnWhats:'Pedir orçamento no WhatsApp',
   formNome:'Seu nome',formEmpresa:'Empresa / marca',formProduto:'Produto',formPrazo:'Prazo que você precisa',formWhats:'Seu WhatsApp',formBtn:'Pedir orçamento',
   formOk:'Recebi! Te chamo em breve.',formErroTexto:'Não consegui enviar agora. ',formErroLink:'Me chama no WhatsApp',
   rodapeLinha:'UGC creator de beleza e tech · {cidade} (BA)',
   assistir:'Assistir: ',noInstagram:'No Instagram',lacunaVideo:'Os melhores na frente, não os mais recentes',
   lacunaCapa:'Retrato com rosto, luz natural e ambiente real. Sem selfie: a capa mostra o seu nível',
   lacunaSobre:'Foto sua no dia a dia, no seu ambiente real de gravação.',
-  waMsg:'Oi, {nome}! Vi seu portfólio e quero conversar sobre vídeos pra minha marca.',waAssunto:'Vídeos UGC para minha marca'},
+  waMsg:'Oi, {nome}! Vi seu portfólio e quero pedir um orçamento.\n\nMarca/produto: \nQuantidade de vídeos: \nOnde vai usar (orgânico e/ou anúncio): \nPrazo: ',waAssunto:'Vídeos UGC para minha marca'},
  en:{tituloPagina:'Anne Rodrigues — UGC portfolio',metaDescricao:'UGC creator for beauty, skincare and tech in Salvador, Brazil. Natural, direct videos made to sell.',
-  menuAria:'Main menu',idiomaAria:'Language / Idioma',navSobre:'About me',navDestaques:'Highlights',navNichos:'Niches',navContato:'Contact',faleComigo:'talk to me',
-  capaLocal:'{cidade}, Bahia · Brazil',verVideos:'See my best videos',falarComigo:'Talk to me',fotoDe:'Photo of ',fotoSobreAlt:'Photo of {nome} in her everyday life',
+  menuAria:'Main menu',idiomaAria:'Language / Idioma',navSobre:'About me',navDestaques:'Highlights',navNichos:'Niches',navContato:'Contact',faleComigo:'request a quote',
+  capaLocal:'{cidade}, Bahia · Brazil',verVideos:'See my best videos',falarComigo:'Request a quote',fotoDe:'Photo of ',fotoSobreAlt:'Photo of {nome} in her everyday life',
   sobreEtiqueta:'About me',prazer:'Nice to meet you, ',subtitulo:'UGC creator from {cidade} (BA), Brazil · beauty, skincare and tech',fotoLegenda:"so glad you're here!",
   sobreTitulo:'Content that feels like a <span class="italico">conversation</span><br><span class="marca-texto">and sells like an ad</span>',
   pillMetodo:'Beauty and tech UGC · script, filming and ad-ready delivery',
@@ -232,14 +232,14 @@ const TEXTOS={
   bilheteVazio:"Paste the brand's real quote or screenshot here",nomeMarca:'brand name',marcasAtendi:"Brands I've worked with: ",
   contatoEtiqueta:'Contact',contatoTitulo:"Let's work <span class=\"italico\">together?</span>",
   contatoTexto:"Message me on WhatsApp or Instagram and I'll reply with a proposal and timelines. Email: {email}",
-  btnWhats:'Message me on WhatsApp',
+  btnWhats:'Request a quote on WhatsApp',
   formNome:'Your name',formEmpresa:'Company / brand',formProduto:'Product',formPrazo:'Deadline you need',formWhats:'Your WhatsApp',formBtn:'Request a quote',
   formOk:"Got it! I'll message you soon.",formErroTexto:"I couldn't send it right now. ",formErroLink:'Message me on WhatsApp',
   rodapeLinha:'Beauty and tech UGC creator · {cidade} (BA), Brazil',
   assistir:'Watch: ',noInstagram:'On Instagram',lacunaVideo:'The best up front, not the most recent',
   lacunaCapa:'Portrait with face, natural light and a real setting. No selfie: the cover shows your level',
   lacunaSobre:'A photo of you in your everyday life, in your real filming space.',
-  waMsg:"Hi, {nome}! I saw your portfolio and I'd like to talk about videos for my brand.",waAssunto:'UGC videos for my brand'}
+  waMsg:"Hi, {nome}! I saw your portfolio and I'd like to request a quote.\n\nBrand/product: \nNumber of videos: \nWhere it will run (organic and/or ads): \nDeadline: ",waAssunto:'UGC videos for my brand'}
 };
 /* Textos dos DADOS em inglês (o resto vem de DADOS) */
 const EN_DADOS={
@@ -305,7 +305,7 @@ function render(){const D=LANG==='en'?Object.assign({},DADOS,EN_DADOS):DADOS,pri
   +'<div class="menu-acoes"><div class="lang-toggle" role="group" aria-label="'+X.idiomaAria+'">'
   +'<button type="button" data-lang="pt" lang="pt-BR" title="Português" aria-pressed="'+(LANG==='pt')+'"'+(LANG==='pt'?' class="ativo"':'')+'>PT</button>'
   +'<button type="button" data-lang="en" lang="en" title="English" aria-pressed="'+(LANG==='en')+'"'+(LANG==='en'?' class="ativo"':'')+'>EN</button></div>'
-  +'<a class="btn" href="#contato">'+X.faleComigo+'</a></div>';
+  +'<a class="btn" target="_blank" rel="noopener" data-track="contato" data-contato="Orçamento WhatsApp" data-origem="menu" href="'+waLink(D)+'">'+X.faleComigo+'</a></div>';
  $('#menu').querySelectorAll('[data-lang]').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang)})});
  $('#faixa').setAttribute('aria-label',X.faixaAria);
  $('#destEtiqueta').textContent=X.destEtiqueta;$('#destTitulo').innerHTML=X.destTitulo;$('#destTexto').textContent=X.destTexto;$('#ctaDestaques').textContent=X.ctaDestaques;
@@ -318,7 +318,7 @@ function render(){const D=LANG==='en'?Object.assign({},DADOS,EN_DADOS):DADOS,pri
  $('#capaLeft').innerHTML='<h1>'+primeiro+'<span>'+D.nome.split(' ').slice(1).join(' ')+'</span></h1>'
   +'<p class="capa-local">'+X.capaLocal.replace('{cidade}',D.cidade)+'</p>'
   +'<p class="frase">'+D.frase+'</p>'
-  +'<div class="capa-btns"><a class="btn creme" href="#destaques">'+X.verVideos+'</a><a class="btn contorno-claro" href="#contato">'+X.falarComigo+'</a></div>';
+  +'<div class="capa-btns"><a class="btn creme" href="#destaques">'+X.verVideos+'</a><a class="btn contorno-claro" target="_blank" rel="noopener" data-track="contato" data-contato="Orçamento WhatsApp" data-origem="capa" href="'+waLink(D)+'">'+X.falarComigo+'</a></div>';
  $('#capaFoto').innerHTML='<img src="'+D.fotoCapa+'" alt="'+X.fotoDe+D.nome+'" onerror="this.parentElement.innerHTML=window.__lacunaCapa">';
  $('#sobreWrap').innerHTML='<div class="prazer"><span class="etiqueta">'+X.sobreEtiqueta+'</span>'
   +'<h2 class="sec-title">'+X.prazer+primeiro+'</h2><p class="subtitulo">'+X.subtitulo.replace('{cidade}',D.cidade)+'</p></div>'
@@ -347,7 +347,7 @@ function render(){const D=LANG==='en'?Object.assign({},DADOS,EN_DADOS):DADOS,pri
  $('#contatoWrap').innerHTML='<span class="etiqueta">'+X.contatoEtiqueta+'</span>'
   +'<h2 class="sec-title">'+X.contatoTitulo+'</h2>'
   +'<p>'+X.contatoTexto.replace('{email}','<a href="mailto:'+D.email+'" data-track="contato" data-contato="E-mail" data-origem="seção de contato">'+D.email+'</a>')+'</p>'
-  +'<div class="contato-btns"><a class="btn" target="_blank" rel="noopener" data-track="contato" data-contato="WhatsApp" data-origem="seção de contato" href="'+waLink(D)+'">'+X.btnWhats+'</a>'
+  +'<div class="contato-btns"><a class="btn" target="_blank" rel="noopener" data-track="contato" data-contato="Orçamento WhatsApp" data-origem="seção de contato" href="'+waLink(D)+'">'+X.btnWhats+'</a>'
   +'<a class="btn contorno" target="_blank" rel="noopener" data-track="contato" data-contato="Instagram" data-origem="seção de contato" href="https://instagram.com/'+D.instagram.replace('@','')+'">Instagram '+D.instagram+'</a></div>'
   +form+'<div class="duvidas">'+D.duvidas.map(function(d){return '<div class="duvida"><b>'+d.pergunta+'</b>'+d.resposta+'</div>'}).join('')+'</div>';
  const f=$('#formOrc');
