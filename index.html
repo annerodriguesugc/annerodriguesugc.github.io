@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:,">
 <title>Anne Rodrigues — portfólio UGC</title>
-<meta name="description" content="UGC creator de beleza, skincare e tech em Salvador. Vídeos naturais, diretos e feitos pra vender.">
+<meta name="description" content="UGC creator de beleza, skincare, tech e lifestyle em Salvador. Vídeos naturais, diretos e feitos pra vender.">
 <meta property="og:title" content="Anne Rodrigues — portfólio UGC">
-<meta property="og:description" content="Gravo vídeos de beleza e tech como quem indica para uma amiga: naturais, diretos e feitos pra vender.">
+<meta property="og:description" content="Gravo vídeos de beleza, skincare, tech e lifestyle como quem indica para uma amiga: naturais, diretos e feitos pra vender.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://annerodriguesugc.github.io">
 <meta property="og:image" content="https://annerodriguesugc.github.io/assets/asset-02.jpg">
@@ -86,6 +86,7 @@ header{background:var(--vinho);padding:22px 0}
 .vid-card.destaque{border-top:4px solid var(--dourado);flex:1.3}
 .vid-box{display:block;position:relative;aspect-ratio:9/16;overflow:hidden;background:var(--preto);border-radius:4px;cursor:pointer;text-decoration:none}
 .vid-box img{width:100%;height:100%;object-fit:cover}
+.vid-box video{width:100%;height:100%;object-fit:cover;display:block;background:var(--preto)}
 .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
 .play span{background:var(--dourado);border-radius:50%;width:44px;height:44px;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(17,17,17,.25)}
 .play span::after{content:'';border-left:15px solid var(--preto);border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
@@ -189,9 +190,9 @@ const TEXTOS={
  pt:{tituloPagina:'Anne Rodrigues — portfólio UGC',metaDescricao:'UGC creator de beleza, skincare e tech em Salvador. Vídeos naturais, diretos e feitos pra vender.',
   menuAria:'Menu principal',idiomaAria:'Idioma / Language',navSobre:'Sobre mim',navDestaques:'Destaques',navNichos:'Nichos',navContato:'Contato',faleComigo:'pedir orçamento',
   capaLocal:'{cidade}, Bahia',verVideos:'Ver meus melhores vídeos',falarComigo:'Pedir orçamento',fotoDe:'Foto de ',fotoSobreAlt:'Foto de {nome} no dia a dia',
-  sobreEtiqueta:'Sobre mim',prazer:'Prazer, ',subtitulo:'criadora UGC de {cidade} (BA) · beleza, skincare e tech',fotoLegenda:'que bom que você veio!',
+  sobreEtiqueta:'Sobre mim',prazer:'Prazer, ',subtitulo:'criadora UGC de {cidade} (BA) · beleza, skincare, tech e lifestyle',fotoLegenda:'que bom que você veio!',
   sobreTitulo:'Conteúdo que parece <span class="italico">conversa</span><br><span class="marca-texto">e vende como anúncio</span>',
-  pillMetodo:'UGC de beleza e tech · roteiro, gravação e entrega prontos para anúncio',
+  pillMetodo:'UGC de beleza, skincare, tech e lifestyle · roteiro, gravação e entrega prontos para anúncio',
   faixaAria:'Marcas atendidas e agenda',faixaExtras:['agenda aberta','vídeo que vende','brilho da rafa'],
   destEtiqueta:'Destaques',destTitulo:'Vídeos que vendem <span class="italico" style="text-transform:none">sem parecer anúncio</span>',
   destTexto:'Toque para assistir com som. Cada formato pode ser adaptado ao seu produto.',ctaDestaques:'Quero um vídeo assim para minha marca',
@@ -208,17 +209,17 @@ const TEXTOS={
   btnWhats:'Pedir orçamento no WhatsApp',
   formNome:'Seu nome',formEmpresa:'Empresa / marca',formProduto:'Produto',formPrazo:'Prazo que você precisa',formWhats:'Seu WhatsApp',formBtn:'Pedir orçamento',
   formOk:'Recebi! Te chamo em breve.',formErroTexto:'Não consegui enviar agora. ',formErroLink:'Me chama no WhatsApp',
-  rodapeLinha:'UGC creator de beleza e tech · {cidade} (BA)',
+  rodapeLinha:'UGC creator de beleza, skincare, tech e lifestyle · {cidade} (BA)',
   assistir:'Assistir: ',noInstagram:'No Instagram',lacunaVideo:'Os melhores na frente, não os mais recentes',
   lacunaCapa:'Retrato com rosto, luz natural e ambiente real. Sem selfie: a capa mostra o seu nível',
   lacunaSobre:'Foto sua no dia a dia, no seu ambiente real de gravação.',
   waMsg:'Oi, {nome}! Vi seu portfólio e quero pedir um orçamento.\n\nMarca/produto: \nQuantidade de vídeos: \nOnde vai usar (orgânico e/ou anúncio): \nPrazo: ',waAssunto:'Vídeos UGC para minha marca'},
- en:{tituloPagina:'Anne Rodrigues — UGC portfolio',metaDescricao:'UGC creator for beauty, skincare and tech in Salvador, Brazil. Natural, direct videos made to sell.',
+ en:{tituloPagina:'Anne Rodrigues — UGC portfolio',metaDescricao:'UGC creator for beauty, skincare, tech and lifestyle in Salvador, Brazil. Natural, direct videos made to sell.',
   menuAria:'Main menu',idiomaAria:'Language / Idioma',navSobre:'About me',navDestaques:'Highlights',navNichos:'Niches',navContato:'Contact',faleComigo:'request a quote',
   capaLocal:'{cidade}, Bahia · Brazil',verVideos:'See my best videos',falarComigo:'Request a quote',fotoDe:'Photo of ',fotoSobreAlt:'Photo of {nome} in her everyday life',
-  sobreEtiqueta:'About me',prazer:'Nice to meet you, ',subtitulo:'UGC creator from {cidade} (BA), Brazil · beauty, skincare and tech',fotoLegenda:"so glad you're here!",
+  sobreEtiqueta:'About me',prazer:'Nice to meet you, ',subtitulo:'UGC creator from {cidade} (BA), Brazil · beauty, skincare, tech and lifestyle',fotoLegenda:"so glad you're here!",
   sobreTitulo:'Content that feels like a <span class="italico">conversation</span><br><span class="marca-texto">and sells like an ad</span>',
-  pillMetodo:'Beauty and tech UGC · script, filming and ad-ready delivery',
+  pillMetodo:'Beauty, skincare, tech and lifestyle UGC · script, filming and ad-ready delivery',
   faixaAria:'Brands worked with and availability',faixaExtras:['now booking','videos that sell',"Rafa's glow"],
   destEtiqueta:'Highlights',destTitulo:'Videos that sell <span class="italico" style="text-transform:none">without looking like ads</span>',
   destTexto:'Tap to watch with sound. Every format can be adapted to your product.',ctaDestaques:'I want a video like this for my brand',
@@ -235,7 +236,7 @@ const TEXTOS={
   btnWhats:'Request a quote on WhatsApp',
   formNome:'Your name',formEmpresa:'Company / brand',formProduto:'Product',formPrazo:'Deadline you need',formWhats:'Your WhatsApp',formBtn:'Request a quote',
   formOk:"Got it! I'll message you soon.",formErroTexto:"I couldn't send it right now. ",formErroLink:'Message me on WhatsApp',
-  rodapeLinha:'Beauty and tech UGC creator · {cidade} (BA), Brazil',
+  rodapeLinha:'Beauty, skincare, tech and lifestyle UGC creator · {cidade} (BA), Brazil',
   assistir:'Watch: ',noInstagram:'On Instagram',lacunaVideo:'The best up front, not the most recent',
   lacunaCapa:'Portrait with face, natural light and a real setting. No selfie: the cover shows your level',
   lacunaSobre:'A photo of you in your everyday life, in your real filming space.',
@@ -243,7 +244,7 @@ const TEXTOS={
 };
 /* Textos dos DADOS em inglês (o resto vem de DADOS) */
 const EN_DADOS={
- frase:"I film beauty and tech videos like I'm recommending something to a friend: natural, direct and made to sell.",
+ frase:"I film beauty, skincare, tech and lifestyle videos like I'm recommending something to a friend: natural, direct and made to sell.",
  sobreTexto:"I'm Anne Rodrigues, a UGC creator from Salvador (BA), Brazil. I live on the coast, love the beach and the pool, I'm a pet mom to Júnior, my dachshund, and soon to Zeca, a shih tzu arriving this Christmas, and I'm a student. I film in my real everyday life: testing beauty and skincare in the routine of someone who lives in the sun, and tech and apps in the routine of someone who studies and creates content. That's why the video comes out natural and direct, like a friend's recommendation, which is what makes people trust and buy.",
  diferenciais:[
   {titulo:'Customer pain points first',texto:"I study your customer's pain points before writing a single line."},
@@ -284,16 +285,16 @@ function waLink(D){const msg=encodeURIComponent(t().waMsg.replace('{nome}',D.nom
  return D.whatsapp?'https://wa.me/55'+D.whatsapp.replace(/\D/g,'')+'?text='+msg:'mailto:'+D.email+'?subject='+encodeURIComponent(t().waAssunto)+'&body='+msg}
 function vidCard(v,opts){opts=opts||{};
  const res=v.res?'<div class="selo-res">'+v.res+'</div>':'';
- const video=v.video?(v.capa?'<img src="'+v.capa+'" alt="" loading="lazy">':'')+'<div class="play"><span aria-hidden="true"></span></div>'
+ const video=v.video?'<video controls playsinline preload="metadata"'+(v.capa?' poster="'+v.capa+'"':'')+' src="'+v.video+'" data-track="video" data-video-titulo="'+escAttr(v.titulo)+'" data-video-nicho="'+escAttr(v.nicho)+'" data-video-formato="'+escAttr(v.formato)+'" data-video-secao="'+escAttr(opts.secao||'')+'" aria-label="'+t().assistir+trTitulo(v.titulo)+'"></video>'
   :lacuna(t().lacunaVideo,'assets/asset-01.mp4');
- const caixa=v.video?'<a class="vid-box" href="'+v.video+'" target="_blank" rel="noopener" data-track="video" data-video-titulo="'+escAttr(v.titulo)+'" data-video-nicho="'+escAttr(v.nicho)+'" data-video-formato="'+escAttr(v.formato)+'" data-video-secao="'+escAttr(opts.secao||'')+'" aria-label="'+t().assistir+trTitulo(v.titulo)+'">'+res+video+'</a>'
-  :'<div class="vid-box">'+res+video+'</div>';
+ const caixa='<div class="vid-box">'+res+video+'</div>';
  const metricas=(v.metricas&&v.metricas.length)?'<div class="vid-metricas"><span class="fonte">'+t().noInstagram+'</span><ul>'
   +v.metricas.map(function(m){return '<li><b>'+m.valor+'</b>'+trMetrica(m.rotulo)+'</li>'}).join('')+'</ul></div>':'';
  return '<article class="vid-card'+(opts.destaque?' destaque':'')+'">'+caixa
   +'<div class="vid-meta">'+(opts.numero?'<div class="vid-num">'+opts.numero+'</div>':'')
   +(opts.rotulo?'<div class="vid-rotulo">'+opts.rotulo+'</div>':'')
   +'<div class="vid-titulo">'+trTitulo(v.titulo)+'</div><div class="vid-nicho">'+trNicho(v.nicho)+' · '+trFormato(v.formato)+'</div>'+metricas+'</div></article>'}
+document.addEventListener('play',function(ev){if(ev.target&&ev.target.tagName==='VIDEO'){document.querySelectorAll('video').forEach(function(v){if(v!==ev.target)v.pause()})}},true);
 function render(){const D=LANG==='en'?Object.assign({},DADOS,EN_DADOS):DADOS,primeiro=D.nome.split(' ')[0],sobrenome=D.nome.split(' ').slice(-1)[0],X=t();
  document.documentElement.lang=LANG==='en'?'en':'pt-BR';
  document.title=X.tituloPagina;
@@ -385,8 +386,8 @@ const DADOS = {
   formspree: "", // endereço do Formspree; vazio = formulário escondido
   umami: "1bdf6ee8-c888-42c9-8f9f-aa141e6fe5fb", // Website ID do Umami Cloud da Anne
   cidade: "Salvador",
-  nichosResumo: "beleza, skincare e tech",
-  frase: "Gravo vídeos de beleza e tech como quem indica para uma amiga: naturais, diretos e feitos pra vender.",
+  nichosResumo: "beleza, skincare, tech e lifestyle",
+  frase: "Gravo vídeos de beleza, skincare, tech e lifestyle como quem indica para uma amiga: naturais, diretos e feitos pra vender.",
   fotoCapa: "assets/asset-02.jpg",
   fotoSobre: "assets/foto-sobre-anne.jpg",
   sobreTexto: "Sou Anne Rodrigues, criadora UGC de Salvador (BA). Moro no litoral, amo praia e piscina, sou mãe de pet do Júnior, meu dachshund, e em breve do Zeca, um shih tzu que chega neste Natal, e sou estudante. Gravo no meu dia a dia de verdade: testando beleza e skincare na rotina de quem vive no sol, e tech e aplicativos na rotina de quem estuda e cria conteúdo. É por isso que o vídeo sai natural, direto e com cara de indicação de amiga, que é o que faz o público confiar e comprar.",
@@ -398,8 +399,8 @@ const DADOS = {
   destaques: [ // um por nicho + trabalho para marca; res = selo, senão ""
     { titulo: "Microfone Bluetooth: antes e depois do áudio", nicho: "tech", formato: "review", video: "assets/asset-30.mp4", capa: "assets/asset-31.jpg", res: "", metricas: [] },
     { titulo: "Mousse de limpeza facial Phállebeauty", nicho: "skincare", formato: "review", video: "assets/asset-24.mp4", capa: "assets/asset-25.jpg", res: "", metricas: [] },
-    { titulo: "Sérum Corporal Glicólico Dove", nicho: "beleza", formato: "review", video: "assets/asset-01.mp4", capa: "assets/asset-07.jpg", res: "", metricas: [{ valor: "219", rotulo: "visualizações" }, { valor: "16", rotulo: "curtidas" }] },
-    { titulo: "Óculos Zoos", nicho: "beleza", formato: "ADS", video: "assets/asset-08.mp4", capa: "assets/asset-09.jpg", res: "marca atendida", metricas: [{ valor: "132", rotulo: "visualizações" }, { valor: "9", rotulo: "curtidas" }, { valor: "6", rotulo: "comentários" }] }
+    { titulo: "Sérum Corporal Glicólico Dove", nicho: "beleza", formato: "review", video: "assets/asset-01.mp4", capa: "assets/asset-07.jpg", res: "", metricas: [] },
+    { titulo: "Óculos Zoos", nicho: "beleza", formato: "ADS", video: "assets/asset-08.mp4", capa: "assets/asset-09.jpg", res: "marca atendida", metricas: [] }
   ],
   nichos: [ // vídeos por nicho; mínimo 3 por nicho
     { nome: "beleza", videos: [
